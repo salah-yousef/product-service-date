@@ -1,0 +1,50 @@
+package com.example.bean;
+
+import java.util.Date;
+
+public class Product {
+	private String code;
+	private String name;
+	private String origin;
+	private Date date;
+	public String getCode() {
+		return code;
+	}
+	public void setCode(String code) {
+		this.code = code;
+	}
+	public String getName() {
+		return name;
+	}
+	public void setName(String name) {
+		this.name = name;
+	}
+	public String getOrigin() {
+		return origin;
+	}
+	public void setOrigin(String origin) {
+		this.origin = origin;
+	}
+	public Date getDate() {
+		return date;
+	}
+	public void setDate(Date date) {
+		this.date = date;
+	}
+	
+	// default constructor
+	public Product() {
+		
+	}
+	
+	public Product(String code, String name, String origin, Date date) {
+		super();
+		this.code = code;
+		this.name = name;
+		this.origin = origin;
+		this.date = date;
+	}
+	
+	
+
+}
